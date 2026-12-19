@@ -3,22 +3,78 @@
 <title>陈玥霖 · 个人作品集</title>
 <style>
 *{box-sizing:border-box}body{margin:auto;background:#f7f6f0;color:#1b302b;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}main{width:min(1160px,90%);margin:auto}a,button{font:inherit;color:inherit;cursor:pointer;text-decoration:none}button{border:none;background:none;padding:0}header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:18px}header{padding:20px 0;border-bottom:1px solid #bdc4bc}b,small{font:13px/1.6 Consolas,monospace;letter-spacing:.06em}header strong{font-size:19px}header a{font-size:14px}section{display:grid;grid-template-columns:1fr 1.08fr;gap:5%;align-items:center;padding:50px 0}h1,h2,h3{font-family:Georgia,"Songti SC",SimSun,serif;margin:0;line-height:1.2}h1{font-size:clamp(50px,6.4vw,92px);margin:16px 0 20px;letter-spacing:-.04em}em{font:italic .5em Georgia;color:#b84b2b;display:block;margin-top:10px;letter-spacing:0}p{color:#43544e;max-width:44em}section p{max-width:27em}figure{margin:0}figure img{width:100%;height:clamp(270px,26vw,380px);object-fit:cover;border-radius:48% 48% 2px 2px}figcaption{font-size:12px;text-align:right}nav{border-block:1px solid #bdc4bc;padding:14px 0;flex-wrap:wrap}nav div{display:flex;gap:18px;flex-wrap:wrap}nav button{font-size:15px;border-bottom:2px solid transparent}button[aria-pressed=true],a:hover{color:#ad4023;border-color:currentColor}article{display:grid;grid-template-columns:1fr 1fr;gap:44px 34px;padding:32px 0 64px}article button{text-align:left;display:block;width:100%}.cover{display:flex;aspect-ratio:1.72;background:#e4e8e1;overflow:hidden;align-items:flex-end;justify-content:center}.cover img{width:91%;display:block;box-shadow:0 8px 28px #26362f29;transition:transform .35s}.cover:hover img{transform:translateY(6px)}.row{margin-top:12px}h2{font-size:26px;margin:8px 0}.row span{font-size:23px}small{color:#675a4c}.desc{font-size:15px;color:#4b5b55}.textart{align-self:center;padding:7%;font:italic clamp(26px,4vw,60px) Georgia;line-height:1.1}.note{padding:28px 0;border-top:1px solid #bac2b9;display:grid;grid-template-columns:1fr 2fr;gap:20px}.note p{margin:0}footer{padding:36px 0}dialog{width:min(92%,650px);padding:30px;background:#fffef9;color:inherit;border:0;max-height:90vh}dialog::backdrop{background:#10261ec4}dialog img{width:100%;max-height:32vh;object-fit:contain;margin:15px 0}dialog a,section a{display:inline-block;border-bottom:1px solid;color:#a03920}dialog button{font-size:26px}dialog .row{margin:0}body:has(dialog[open]){overflow:hidden}
-:focus-visible{outline:2px solid #af4a32;outline-offset:5px}button[hidden],a[hidden]{display:none!important}header{flex-wrap:wrap}header a:last-child{margin-left:auto}section{padding-block:38px}.hero p{max-width:31em}.hero-actions{display:flex;gap:20px;flex-wrap:wrap}figcaption{margin-top:6px}.shelf{padding:32px 0;border-top:1px solid #bdc4bc}.shelf>h2{margin:0 0 20px}.shelf article{padding:0;gap:26px;grid-template-columns:repeat(4,minmax(0,1fr))}.shelf:last-of-type article{grid-template-columns:repeat(3,minmax(0,1fr))}.shelf h3{font-size:23px;margin:9px 0 3px}.shelf .row{margin:8px 0 0}.cover img{width:100%;height:100%;object-fit:cover;object-position:top}.cover:hover img{transform:none}.cover.text{align-items:center;background:#d7e3dc;color:#234b3c;font:clamp(23px,4vw,44px) Georgia,SimSun,serif}.cover[data-id="sugar"]{background:#f2dec5;color:#733b2a}.cover[data-id="8"]{background:#e0e3ed;color:#373f65}.wheel-layout{border-top:1px solid #bdc4bc;grid-template-columns:1fr 1fr}.wheel-wrap{width:min(300px,78vw);margin:auto;position:relative;padding:12px;perspective:680px}.wheel-pointer{position:absolute;z-index:1;left:calc(50% - 11px);top:2px;border-left:11px solid transparent;border-right:11px solid transparent;border-top:22px solid #a23c26}.wheel{aspect-ratio:1;border-radius:50%;border:8px solid #faf5e7;background:conic-gradient(from -15deg,#254e41,#548271,#dfcfaf,#ac624a,#693e35,#354c63,#254e41);box-shadow:0 11px 0 #233e37,0 16px 28px #293c3250;position:relative;transform:rotate(var(--angle,0deg));transition:transform 1.35s cubic-bezier(.15,.7,.15,1)}.wheel i{position:absolute;inset:3%;display:grid;justify-items:center;align-items:start;transform:rotate(var(--slice));font:13px Consolas;color:white;text-shadow:0 1px 3px #1d2824}.wheel:after{content:'';position:absolute;inset:40%;border-radius:50%;background:#f9f0d7;border:5px solid #b99256;box-shadow:0 3px 9px #34322070}.spin{background:#24493b;color:white;padding:8px 18px;border-radius:3px}.spin:disabled{opacity:.55;cursor:default}.subtle{border-bottom:1px solid currentColor;color:#a03920;margin-left:14px}.wheel-output{min-height:3em}dialog p{margin:12px 0}dialog a{margin-right:12px}footer{border-top:1px solid #bdc4bc}
-@media(max-width:900px){.shelf article,.shelf:last-of-type article{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){section,.wheel-layout{grid-template-columns:1fr;gap:24px}.hero figure{grid-row:2}.hero img{height:210px}.wheel-wrap{width:min(240px,74vw)}.shelf article,.shelf:last-of-type article{gap:22px 14px}.shelf h3{font-size:20px}.shelf .desc{font-size:13px}header b{display:none}}
+:focus-visible{outline:2px solid #af4a32;outline-offset:5px}button[hidden],a[hidden]{display:none!important}header{flex-wrap:wrap}header a:last-child{margin-left:auto}section{padding-block:38px}.hero p{max-width:31em}.hero-actions{display:flex;gap:20px;flex-wrap:wrap}figcaption{margin-top:6px}.shelf{padding:32px 0;border-top:1px solid #bdc4bc}.shelf>h2{margin:0 0 20px}.shelf article{padding:0;gap:26px;grid-template-columns:repeat(4,minmax(0,1fr))}.shelf:last-of-type article{grid-template-columns:repeat(3,minmax(0,1fr))}.shelf h3{font-size:23px;margin:9px 0 3px}.shelf .row{margin:8px 0 0}.cover img{width:100%;height:100%;object-fit:cover;object-position:top}.cover:hover img{transform:none}.cover.text{align-items:center;background:#d7e3dc;color:#234b3c;font:clamp(23px,4vw,44px) Georgia,SimSun,serif}.cover[data-id="sugar"]{background:#f2dec5;color:#733b2a}.cover[data-id="8"]{background:#e0e3ed;color:#373f65}
+header{padding:18px 0;font-size:13px;letter-spacing:.09em}
+.hero{grid-template-columns:.94fr 1.06fr;gap:3%;padding:clamp(30px,5vh,72px) 0 24px}
+h1{font-size:clamp(75px,8.5vw,128px);font-weight:600;letter-spacing:-.05em;margin:0 0 28px}
+em{margin-top:2px;font-size:.45em}
+.major{font-size:15px;color:#243d35}
+.intro{font-size:17px;line-height:1.95;max-width:24em;margin:20px 0 30px}
+.play{display:grid;justify-items:center;min-width:0}
+.wheel-wrap{width:min(100%,60vh,540px);position:relative;aspect-ratio:1;margin:10px auto 0;isolation:isolate}
+.spin,.wheel{display:block;border-radius:50%;width:100%;height:100%}
+.spin{touch-action:pan-y;position:relative;background:linear-gradient(145deg,#ffedb2,#ad7137 58%,#ffe4a4);padding:1.4%;border:2px solid #79572e;box-shadow:0 5px 0 #926e41,0 11px 0 #243d34,0 24px 30px -12px #283d3655}
+.wheel{transition:transform 2.15s cubic-bezier(.14,.65,.11,1);transform:rotate(var(--angle,0deg))}
+.pointer{position:absolute;top:-3.4%;left:45.5%;width:9%;height:13%;pointer-events:none;filter:drop-shadow(0 3px 2px #4b210b77)}
+.pointer:before,.pointer:after{content:"";position:absolute;inset:0;background:#a2331a;clip-path:polygon(0 10%,50% 0,100% 10%,50% 100%)}
+.pointer:after{inset:4% 9% 12%;background:linear-gradient(90deg,#ff9264 50%,#de4b24 50%)}
+.knob{position:absolute;inset:36%;border-radius:50%;display:grid;place-items:center;color:#fff8e7;background:radial-gradient(circle at 36% 24%,#ee673f,#bb351c 80%);font-size:clamp(17px,2vw,28px);font-weight:700;border:5px solid #ffe4aa;box-shadow:0 4px 0 #996331,0 9px 14px #241c194a,inset 0 2px 3px #ffb797;transition:scale .2s}
+.spin:enabled:hover .knob{scale:1.055}
+.spin:enabled:active .knob{scale:.96}
+.spin:disabled{cursor:default}
+.feedback{margin:30px 0 0;min-height:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;color:#46594e;font-size:14px}
+.reset{color:#a03920;border-bottom:1px solid}
+@media(max-width:900px){.intro{font-size:15px}.major{font-size:14px}.shelf article,.shelf:last-of-type article{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){
+header{font-size:11px;letter-spacing:.02em;padding:12px 0}
+.hero{display:flex;flex-direction:column;align-items:stretch;text-align:center;gap:13px;padding:20px 0}
+h1{font-size:clamp(48px,14vw,78px);margin:0}
+em{font-size:.45em}
+.major{font-size:13px;margin:8px auto 2px}
+.bio{display:contents}
+.bio h1{order:0}.major{order:1;margin:0}.play{order:2}.intro{order:3;margin:0 auto;font-size:14px;text-align:left;line-height:1.75}.browse{display:none}
+.wheel-wrap{width:min(86vw,49svh,420px);margin:8px auto 0}
+.feedback{margin-top:23px;font-size:13px}
+.shelf article,.shelf:last-of-type article{gap:22px 14px}.shelf h3{font-size:20px}.shelf .desc{font-size:13px}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 
-</style>
-<main id="top">
-<header><strong>陈玥霖　<b>YUELIN CHEN</b></strong><a href="#work">作品目录</a></header>
-<section class="hero">
-  <div><h1>陈玥霖<em>Yuelin Chen</em></h1><p>中央财经大学 · 人力资源管理，辅修法学</p><p>我做过门店和街头调研，也做面向真实使用场景的工具。这里有我负责的研究、参与设计的产品，以及课余完成的创意作品。</p><div class="hero-actions"><a href="#work">浏览作品 ↓</a><a href="#discover">用转盘逛逛</a></div></div>
-  <figure><img src="dusk.webp" alt="晚霞映在校园操场上"><figcaption>校园晚霞　摄影 / 陈玥霖</figcaption></figure>
+.shelf:first-child article{grid-template-columns:repeat(2,minmax(0,1fr))}
+.shelf:first-child .cover{aspect-ratio:3.6}
+.shelf:last-of-type article{grid-template-columns:repeat(4,minmax(0,1fr))}
+.about{border-top:1px solid #bdc4bc;gap:5%}
+.about img{border-radius:2px;height:230px}
+.about p{font-size:15px}
+@media(max-width:900px){.shelf:last-of-type article{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf:first-child .cover{aspect-ratio:1.72}}
+@media(max-width:720px){.about{grid-template-columns:1fr;gap:14px}}
+</style><main id="top">
+<header><span>YUELIN CHEN　/　个人作品集</span><a href="#work">作品目录 ↓</a></header>
+<section class="hero" id="discover" aria-labelledby="name">
+  <div class="bio">
+    <h1 id="name">陈玥霖<em>Yuelin Chen</em></h1>
+    <p class="major">中央财经大学 · 人力资源管理，辅修法学</p>
+    <p class="intro">我在粥店问顾客为什么会再来，也陪第一次写歌的人试用音乐软件。我喜欢从一个具体的问题出发，把听到的答案做成方案或工具。</p>
+    <a class="browse" href="#work">直接浏览作品 ↓</a>
+  </div>
+  <div class="play">
+    <div class="wheel-wrap">
+      <button class="spin" type="button" aria-label="转一下，随机打开一件作品">
+        <canvas class="wheel" width="1440" height="1440" aria-hidden="true"></canvas>
+        <span class="knob">转一下</span>
+      </button>
+      <span class="pointer" aria-hidden="true"></span>
+    </div>
+    <div class="feedback"><span class="wheel-output" role="status" aria-live="polite"></span><button type="button" class="reset" hidden>开启新一轮 ↻</button></div>
+  </div>
 </section>
 <div id="work" aria-label="作品目录"></div>
-<section id="discover" class="wheel-layout" aria-labelledby="wheel-title">
-  <div><h2 id="wheel-title">下一件，看什么？</h2><p>转一次，发现一件本轮还没抽到的作品。</p><button type="button" class="spin">转一下</button><button type="button" class="subtle reset" hidden>开启新一轮</button><p class="wheel-output" role="status" aria-live="polite"></p></div>
-  <div class="wheel-wrap" aria-hidden="true"><div class="wheel-pointer"></div><div class="wheel"></div></div>
+
+<section class="about">
+  <div><h2>关于我</h2>
+    <p>在联想做人力资源实习生时，我负责联系候选人，协调面试，跟进不同团队的招聘进度。</p>
+    <p>在天衡联合律师事务所担任律师助理期间，我协助整理涉税争议咨询纪要，梳理判决已确认的事实和仍有争议的问题，检索相关法规与案例。</p>
+  </div>
+  <figure><img src="dusk.webp" loading="lazy" alt="校园操场上空的晚霞"><figcaption>校园晚霞　摄影 / 陈玥霖</figcaption></figure>
 </section>
 <footer><span>陈玥霖 · 个人作品集</span><a href="#top">回到顶部 ↑</a></footer>
 </main>
@@ -31,7 +87,7 @@ const works = [
     "title": "门店复购与消费场景研究",
     "intro": "学生和上班族什么时候会再次走进粥店？我带队走访两家门店，结合访谈和问卷，设计六套消费场景方案。",
     "result": "回访店长后，我们结合营业时间和备餐条件，建议优先试点早餐快取和工作日午餐。项目获 CMAU 全国总决赛三等奖。",
-    "group": "调研与产品"
+    "group": "商业调研"
   },
   {
     "id": "5",
@@ -42,7 +98,7 @@ const works = [
     "url": "https://lightmuse.vence.com.cn/",
     "link": "浏览创作场景",
     "image": "5.jpg",
-    "group": "调研与产品"
+    "group": "产品与工具"
   },
   {
     "id": "0",
@@ -53,7 +109,7 @@ const works = [
     "url": "https://zhiheng-case-studio.pages.dev/",
     "link": "对照两则案例",
     "image": "0.jpg",
-    "group": "调研与产品"
+    "group": "产品与工具"
   },
   {
     "id": "sugar",
@@ -63,7 +119,7 @@ const works = [
     "result": "作品在央视频、央视财经播出。",
     "url": "https://m.yangshipin.cn/portrait_video?pageContext=btype%3Dforum%26cpid%3D18141108032684006%26ctype%3Dcpid%26from%3D100013%26state%3Dinit%26ts%3D1759277722%26vid%3Dh000050jisz&serverFrom=510103&vid=h000050jisz",
     "link": "在央视频观看",
-    "group": "调研与产品"
+    "group": "商业调研"
   },
   {
     "id": "4",
@@ -74,7 +130,7 @@ const works = [
     "url": "https://2736181935-cloud.github.io/junxun-photo-guide/",
     "link": "查看手册",
     "image": "4.jpg",
-    "group": "实用工具"
+    "group": "影像与互动"
   },
   {
     "id": "8",
@@ -85,7 +141,7 @@ const works = [
     "url": "https://github.com/2736181935-cloud/hss-paper-section-audit",
     "link": "查看公开仓库",
     "image": null,
-    "group": "实用工具"
+    "group": "产品与工具"
   },
   {
     "id": "9",
@@ -96,7 +152,7 @@ const works = [
     "url": "https://2736181935-cloud.github.io/life-studio/wear/",
     "link": "试搭一套衣服",
     "image": "9.jpg",
-    "group": "实用工具"
+    "group": "产品与工具"
   },
   {
     "id": "10",
@@ -107,7 +163,7 @@ const works = [
     "url": "https://2736181935-cloud.github.io/life-studio/youxu/",
     "link": "安排今天",
     "image": "10.jpg",
-    "group": "实用工具"
+    "group": "产品与工具"
   },
   {
     "id": "2",
@@ -118,7 +174,7 @@ const works = [
     "url": "https://www.dbti.com.cn/",
     "link": "选择答辩赛道",
     "image": "2.jpg",
-    "group": "创意实验"
+    "group": "影像与互动"
   },
   {
     "id": "7",
@@ -129,7 +185,7 @@ const works = [
     "url": "https://2736181935-cloud.github.io/biao-li-qiankun-poker/",
     "link": "开启牌局",
     "image": "7.jpg",
-    "group": "创意实验"
+    "group": "影像与互动"
   },
   {
     "id": "1",
@@ -140,10 +196,10 @@ const works = [
     "url": "https://huajian-flower-studio.pages.dev/",
     "link": "搭一束花",
     "image": "1.jpg",
-    "group": "创意实验"
+    "group": "影像与互动"
   }
 ];
-const groups = ['调研与产品', '实用工具', '创意实验'];
+const groups = ["商业调研", "产品与工具", "影像与互动"];
 const illustrations = {'cmau': '门店调研', 'sugar': '街访报道', '8': '论文审查'};
 const q = selector => document.querySelector(selector);
 const modal = q('dialog');
@@ -228,22 +284,69 @@ for (const group of groups) {
   shelf.append(heading, grid);
   q('#work').append(shelf);
 }
-for (let index = 0; index < works.length; index++) {
-  const mark = document.createElement('i');
-  mark.textContent = index + 1;
-  mark.style.setProperty('--slice', (index / works.length * 360) + 'deg');
-  wheel.append(mark);
+const palette = ['#17483f','#f5d9a0','#be4c30','#f9eed4','#336665','#edd298','#963f30','#f6e8c7','#245346','#ecc686','#a54329'];
+function paintWheel() {
+  const ctx = wheel.getContext('2d');
+  const step = Math.PI * 2 / works.length;
+  ctx.save();
+  ctx.translate(720,720);
+  ctx.fillStyle = '#173b32';
+  ctx.beginPath();
+  ctx.arc(0,0,720,0,Math.PI*2);
+  ctx.fill();
+  works.forEach((work,index) => {
+    const done = drawn.has(work.id);
+    ctx.save();
+    ctx.rotate(index * step);
+    ctx.beginPath();
+    ctx.moveTo(0,0);
+    ctx.arc(0,0,659,-Math.PI/2-step/2,-Math.PI/2+step/2);
+    ctx.closePath();
+    ctx.fillStyle = done ? '#cad0c2' : palette[index];
+    ctx.fill();
+    ctx.strokeStyle = '#e9c38b';
+    ctx.lineWidth = 4;
+    ctx.stroke();
+    ctx.fillStyle = done ? '#486055' : index%2 ? '#163f37' : '#ffefd1';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.font = 'bold 56px Georgia, "Microsoft YaHei", sans-serif';
+    ctx.fillText(done ? '✓' : '✦',0,-588);
+    ctx.translate(0,-392);
+    ctx.rotate(index > works.length / 2 ? Math.PI/2 : -Math.PI/2);
+    ctx.font = 'bold 52px "Microsoft YaHei",sans-serif';
+    ctx.fillText(work.name,0,0,298);
+    ctx.restore();
+    for(let j=0;j<3;j++) {
+      ctx.save();
+      ctx.rotate((index + j/3)*step);
+      ctx.fillStyle='#f9d998';
+      ctx.beginPath();
+      ctx.arc(0,-688,j===0 ? 12 : 6,0,Math.PI*2);
+      ctx.fill();
+      ctx.restore();
+    }
+  });
+  ctx.restore();
 }
-
 function saveDrawn() {
   try { localStorage.setItem(storageKey, JSON.stringify([...drawn])); } catch {}
 }
 function updateWheel(message = '') {
+  paintWheel();
   const remaining = works.length - drawn.size;
+  q('.knob').textContent = remaining ? '转一下' : '已抽完';
   spin.disabled = remaining === 0;
   reset.hidden = remaining !== 0;
-  output.textContent = [message, remaining ? '本轮还剩 ' + remaining + ' 件。' : '本轮所有作品已抽完。'].filter(Boolean).join(' ');
+  output.textContent = [message, remaining ? '本轮还剩 ' + remaining + ' 件 · 不重复抽取' : '本轮所有作品已抽完。'].filter(Boolean).join(' ');
 }
+let touchStart;
+spin.addEventListener('touchstart', event => {
+  touchStart = event.touches[0].clientX;
+}, {passive:true});
+spin.addEventListener('touchend', event => {
+  if (Math.abs(event.changedTouches[0].clientX - touchStart) > 44) spin.click();
+}, {passive:true});
 spin.addEventListener('click', () => {
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
@@ -252,6 +355,7 @@ spin.addEventListener('click', () => {
   const choices = works.filter(work => !drawn.has(work.id));
   if (!choices.length) { updateWheel(); return; }
   spin.disabled = true;
+  q('.knob').textContent = '抽取中';
   const work = choices[Math.floor(Math.random() * choices.length)];
   drawn.add(work.id);
   saveDrawn();
@@ -263,7 +367,7 @@ spin.addEventListener('click', () => {
   setTimeout(() => {
     updateWheel('抽到了《' + work.name + '》。');
     showWork(work);
-  }, motion ? 0 : 1380);
+  }, motion ? 0 : 2180);
 });
 reset.addEventListener('click', () => {
   drawn.clear();
